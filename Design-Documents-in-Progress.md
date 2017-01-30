@@ -1,1 +1,0 @@
-[Generalized Horizontal Interpolation](https://github.com/MPAS-Dev/MPAS-Analysis/wiki/Design-Document:-Generalized-Horizontal-Interpolation)
