@@ -1,0 +1,7 @@
+============================= test session starts ==============================
+platform linux2 -- Python 2.7.13, pytest-3.0.7, py-1.4.33, pluggy-0.4.0
+rootdir: /autofs/nccs-svm1_home1/pwolfram/TESTING_ONLY, inifile:
+collected 0 items
+
+========================= no tests ran in 0.00 seconds =========================
+python: can't open file 'run_analysis.py': [Errno 2] No such file or directory
