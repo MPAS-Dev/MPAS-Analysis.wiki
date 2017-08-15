@@ -1,0 +1,49 @@
+/autofs/nccs-svm1_home1/pwolfram/MPAS-Analysis_TESTING_ONLY
+============================= test session starts ==============================
+platform linux2 -- Python 2.7.13, pytest-3.0.7, py-1.4.33, pluggy-0.4.0
+rootdir: /autofs/nccs-svm1_home1/pwolfram/MPAS-Analysis_TESTING_ONLY, inifile:
+collected 34 items
+
+mpas_analysis/test/test_climatology.py .......
+mpas_analysis/test/test_generalized_reader.py ....
+mpas_analysis/test/test_interpolate.py ...
+mpas_analysis/test/test_io_utility.py .
+mpas_analysis/test/test_mpas_config_parser.py ...
+mpas_analysis/test/test_mpas_xarray.py ......
+mpas_analysis/test/test_namelist_streams_interface.py ...
+mpas_analysis/test/test_run_analysis_utils.py .
+mpas_analysis/test/test_timekeeping.py ......
+
+========================== 34 passed in 60.39 seconds ==========================
+
+Plotting streamfunction of Meridional Overturning Circulation (MOC)...
+Traceback (most recent call last):
+  File "run_analysis.py", line 243, in <module>
+    analysis(config)
+  File "run_analysis.py", line 182, in analysis
+    moc_streamfunction(config)
+  File "/autofs/nccs-svm1_home1/pwolfram/MPAS-Analysis_TESTING_ONLY/mpas_analysis/ocean/meridional_overturning_circulation.py", line 75, in moc_streamfunction
+    variableMap, plotsDirectory = setup_task(config, componentName='ocean')
+  File "/autofs/nccs-svm1_home1/pwolfram/MPAS-Analysis_TESTING_ONLY/mpas_analysis/shared/analysis_task.py", line 78, in setup_task
+    namelist = NameList(namelistFileName)
+  File "/autofs/nccs-svm1_home1/pwolfram/MPAS-Analysis_TESTING_ONLY/mpas_analysis/shared/io/namelist_streams_interface.py", line 77, in __init__
+    self.nml = convert_namelist_to_dict(fname)
+  File "/autofs/nccs-svm1_home1/pwolfram/MPAS-Analysis_TESTING_ONLY/mpas_analysis/shared/io/namelist_streams_interface.py", line 35, in convert_namelist_to_dict
+    with open(fname) as f:
+IOError: [Errno 13] Permission denied: '/lustre/atlas1/cli115/scratch/vanroek/GMPAS-IAF_oRRS18to6v3/run/mpas-o_in'
+
+Plotting streamfunction of Meridional Overturning Circulation (MOC)...
+Traceback (most recent call last):
+  File "run_analysis.py", line 243, in <module>
+    analysis(config)
+  File "run_analysis.py", line 182, in analysis
+    moc_streamfunction(config)
+  File "/autofs/nccs-svm1_home1/pwolfram/MPAS-Analysis_TESTING_ONLY/mpas_analysis/ocean/meridional_overturning_circulation.py", line 75, in moc_streamfunction
+    variableMap, plotsDirectory = setup_task(config, componentName='ocean')
+  File "/autofs/nccs-svm1_home1/pwolfram/MPAS-Analysis_TESTING_ONLY/mpas_analysis/shared/analysis_task.py", line 78, in setup_task
+    namelist = NameList(namelistFileName)
+  File "/autofs/nccs-svm1_home1/pwolfram/MPAS-Analysis_TESTING_ONLY/mpas_analysis/shared/io/namelist_streams_interface.py", line 77, in __init__
+    self.nml = convert_namelist_to_dict(fname)
+  File "/autofs/nccs-svm1_home1/pwolfram/MPAS-Analysis_TESTING_ONLY/mpas_analysis/shared/io/namelist_streams_interface.py", line 35, in convert_namelist_to_dict
+    with open(fname) as f:
+IOError: [Errno 13] Permission denied: '/lustre/atlas1/cli115/scratch/vanroek/GMPAS-IAF_oRRS18to6v3/run/mpas-o_in'
